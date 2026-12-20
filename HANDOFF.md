@@ -30,6 +30,7 @@ v1 is finished. Next work is outside v1 (see the spec's "next steps": Dataverse 
 - 2026-12-20 — T05 (edit title (double-click, Enter/Esc)) merged.
 - 2026-12-20 — T06 (filters and remaining counter) merged.
 - 2026-12-20 — T07 (clear completed) merged.
+- 2026-12-20 — T08 (responsive polish and final acceptance check) merged.
 
 ## Handoff prompt (paste into a new AI / account)
 > Read `AGENTS.md`, `TODO-spec.md`, `TASKS.md` and `HANDOFF.md` in this repo. Follow the Workflow in `AGENTS.md`: pull, claim the first available task in `TASKS.md` (push the claim; if rejected, pick another), work on a `task/Txx-...` branch, open a PR, and stop after that one task.

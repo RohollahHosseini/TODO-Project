@@ -16,7 +16,7 @@ Owner: the account/agent name that claimed the task (e.g. `account-A`, `account-
 | T05 | Edit title (double-click; Enter saves, Esc cancels) | done | claude | T03 | `ui.js`, `app.js`, `styles.css` |
 | T06 | Filters (all / active / done) + remaining counter | done | claude | T04 | `ui.js`, `app.js`, `styles.css` |
 | T07 | Clear all completed | done | claude | T04 | `ui.js`, `app.js`, `styles.css` |
-| T08 | Responsive polish + final run of the acceptance checklist | in-progress | claude | T05, T06, T07 | `styles.css` (+ small fixes anywhere, noted in the PR) |
+| T08 | Responsive polish + final run of the acceptance checklist | done | claude | T05, T06, T07 | `styles.css` (+ small fixes anywhere, noted in the PR) |
 
 T01 and T02 are independent: two accounts can take them at the same time.
 T05, T06 and T07 can run in parallel after their dependencies are `done`.
