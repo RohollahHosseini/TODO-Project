@@ -28,6 +28,7 @@ Open `TASKS.md`, follow the Workflow in `AGENTS.md`, and claim the first availab
 - 2026-12-20 — T03 (render list and add task) merged.
 - 2026-12-20 — T04 (toggle done and delete) merged.
 - 2026-12-20 — T05 (edit title (double-click, Enter/Esc)) merged.
+- 2026-12-20 — T06 (filters and remaining counter) merged.
 
 ## Handoff prompt (paste into a new AI / account)
 > Read `AGENTS.md`, `TODO-spec.md`, `TASKS.md` and `HANDOFF.md` in this repo. Follow the Workflow in `AGENTS.md`: pull, claim the first available task in `TASKS.md` (push the claim; if rejected, pick another), work on a `task/Txx-...` branch, open a PR, and stop after that one task.

@@ -14,8 +14,8 @@ Owner: the account/agent name that claimed the task (e.g. `account-A`, `account-
 | T03 | Wiring + render list + add task (Enter / «افزودن»), reject empty titles | done | claude | T01, T02 | `app.js`, `ui.js`, `index.html` (script tags only) |
 | T04 | Toggle done + delete | done | claude | T03 | `ui.js`, `app.js`, `styles.css` |
 | T05 | Edit title (double-click; Enter saves, Esc cancels) | done | claude | T03 | `ui.js`, `app.js`, `styles.css` |
-| T06 | Filters (all / active / done) + remaining counter | in-progress | claude | T04 | `ui.js`, `app.js`, `styles.css` |
-| T07 | Clear all completed | todo |  | T04 | `ui.js`, `app.js`, `styles.css` |
+| T06 | Filters (all / active / done) + remaining counter | done | claude | T04 | `ui.js`, `app.js`, `styles.css` |
+| T07 | Clear all completed | in-progress | claude | T04 | `ui.js`, `app.js`, `styles.css` |
 | T08 | Responsive polish + final run of the acceptance checklist | todo |  | T05, T06, T07 | `styles.css` (+ small fixes anywhere, noted in the PR) |
 
 T01 and T02 are independent: two accounts can take them at the same time.
