@@ -27,3 +27,4 @@ Open `TASKS.md`, follow the Workflow in `AGENTS.md`, and claim the first availab
 
 ## Handoff prompt (paste into a new AI / account)
 > Read `AGENTS.md`, `TODO-spec.md`, `TASKS.md` and `HANDOFF.md` in this repo. Follow the Workflow in `AGENTS.md`: pull, claim the first available task in `TASKS.md` (push the claim; if rejected, pick another), work on a `task/Txx-...` branch, open a PR, and stop after that one task.
+- 2026-12-20 — T01 (skeleton) and T02 (data layer) merged.
