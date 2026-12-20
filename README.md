@@ -35,7 +35,11 @@ The app uses classic script tags and is intended to work from `file://` as well 
 | `TODO-spec.md` | Product requirements and acceptance criteria (Persian). |
 | `AGENTS.md` | Required workflow and instructions for AI coding agents. |
 | `TASKS.md` | Task board, ownership, dependencies, and acceptance criteria. |
-| `HANDOFF.md` | Current project status, decisions, acceptance checklist, and task log. |
+| `HANDOFF.md` | Current project status, decisions, open questions, and task log. |
+| `check.sh`, `tests/` | One verification command (`./check.sh`): syntax, structure, secret scan, unit tests, browser tests, file map. |
+| `docs/` | `WORKFLOW.md` (full method, Persian), `ARCHITECTURE.md`, `FILEMAP.md`, `decisions.md`, `prompts.md`, `TASKS-ARCHIVE.md`. |
+| `CLAUDE.md`, `GEMINI.md` | One-line pointers to `AGENTS.md` for tools that look for these names. |
+| `README.md` | This file. |
 
 ### Runtime flow
 
@@ -68,11 +72,13 @@ Data is local to the browser profile and origin (or local-file context). It is n
 
 ## Development and contribution
 
+Run `./check.sh` before every pull request (browser tests need Playwright; without it they are skipped). The complete method is explained in [docs/WORKFLOW.md](docs/WORKFLOW.md).
+
 Before making changes, read these files in order:
 
 1. [TODO-spec.md](TODO-spec.md) — product requirements.
 2. [TASKS.md](TASKS.md) — task status, dependencies, and allowed file scope.
-3. [HANDOFF.md](HANDOFF.md) — current status and decisions.
+3. [HANDOFF.md](HANDOFF.md) — current status, decisions, open questions.
 4. [AGENTS.md](AGENTS.md) — mandatory collaboration workflow.
 
 The repository workflow is one task per branch and pull request. Claim an available task in `TASKS.md` before implementation, stay within the task's allowed file scope, verify its acceptance criteria, and open a pull request. A different account or agent should review the pull request. Do not merge your own pull request unless the repository owner explicitly approves it.
