@@ -78,6 +78,7 @@ body {
   padding: 10px 4px;
   border-bottom: 1px solid var(--line);
 }
+.todo-item:last-child { border-bottom: none; }
 .todo-item__check { width: 18px; height: 18px; flex: none; }
 .todo-item__title { flex: 1; min-width: 0; overflow-wrap: anywhere; cursor: text; }
 .todo-item.is-done .todo-item__title { color: var(--muted); text-decoration: line-through; }
