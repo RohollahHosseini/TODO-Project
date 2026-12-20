@@ -5,7 +5,7 @@ Short, current summary for whoever (agent or account) picks this up next. The ta
 ## Status
 - Spec: done (`TODO-spec.md`)
 - Workflow and task board: set up (`AGENTS.md`, `TASKS.md`)
-- Code: not started (see `TASKS.md` for what is available)
+- Code: v1 complete (T01–T08 done). Open `index.html` in a browser; no build needed.
 
 ## Decisions
 - No build step, no dependencies. Plain `index.html` + `styles.css` + `storage.js` + `ui.js` + `app.js`, loaded with classic `<script>` tags (ES modules do not work from `file://`).
@@ -14,13 +14,13 @@ Short, current summary for whoever (agent or account) picks this up next. The ta
 - One task = one branch = one PR; a different account/agent reviews; tasks are claimed via `TASKS.md`.
 
 ## Next step
-Open `TASKS.md`, follow the Workflow in `AGENTS.md`, and claim the first available task. T01 and T02 can be taken in parallel.
+v1 is finished. Next work is outside v1 (see the spec's "next steps": Dataverse sync, due dates, priorities). Add new rows to `TASKS.md` (T09+) before starting.
 
-## Acceptance checklist (from the spec; verified in T08)
-- [ ] Reloading the page keeps the tasks.
-- [ ] Empty or whitespace-only titles are rejected.
-- [ ] Filters show the right list; the counter counts only active tasks.
-- [ ] Editing: Enter saves, Esc cancels.
+## Acceptance checklist (from the spec; verified in T08 with automated Chromium checks, mobile 360px and desktop 1280px)
+- [x] Reloading the page keeps the tasks.
+- [x] Empty or whitespace-only titles are rejected.
+- [x] Filters show the right list; the counter counts only active tasks.
+- [x] Editing: Enter saves, Esc cancels.
 
 ## Log (append one line per merged task, newest last)
 - 2026-12-19 — Repo structure, workflow and task board created.
