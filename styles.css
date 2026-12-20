@@ -121,6 +121,9 @@ body {
 .filter { padding: 4px 10px; }
 .filter.is-active { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
 
+.btn:disabled { opacity: 0.45; cursor: default; }
+.btn:disabled:hover { color: var(--muted); }
+
 /* --- small screens --- */
 @media (max-width: 480px) {
   body { padding: 12px 10px; }
