@@ -49,6 +49,17 @@
     els.empty.hidden = items.length > 0;
   }
 
+  // --- T06: filter buttons + remaining counter ---
+  function renderFooter(activeCount, filter) {
+    els.counter.textContent = activeCount.toLocaleString('fa-IR') + ' کار باقی مانده';
+    var buttons = document.querySelectorAll('.filter');
+    for (var i = 0; i < buttons.length; i++) {
+      var on = buttons[i].dataset.filter === filter;
+      buttons[i].classList.toggle('is-active', on);
+      buttons[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+
   // --- T05: inline edit ---
   /**
    * Replaces the title of `li` with an input.
@@ -90,6 +101,7 @@
   global.TodoUI = {
     init: init,
     render: render,
+    renderFooter: renderFooter,
     startEdit: startEdit,
     showHint: showHint,
     getInput: function () { return els.input; }

@@ -5,12 +5,23 @@
   var items = [];
   var state = { filter: 'all' };
 
+  // --- T06: filter ---
   function visibleItems() {
+    if (state.filter === 'active') return items.filter(function (it) { return !it.done; });
+    if (state.filter === 'done') return items.filter(function (it) { return it.done; });
     return items;
   }
 
   function refresh() {
     TodoUI.render(visibleItems(), state);
+    TodoUI.renderFooter(TodoStore.countActive(items), state.filter);
+  }
+
+  function onFilterClick(event) {
+    var btn = event.target.closest('.filter');
+    if (!btn) return;
+    state.filter = btn.dataset.filter;
+    refresh();
   }
 
   function commit(next) {
@@ -79,6 +90,7 @@
     list.addEventListener('change', onListChange);
     list.addEventListener('click', onListClick);
     list.addEventListener('dblclick', onListDblClick);
+    document.querySelector('.filters').addEventListener('click', onFilterClick);
     TodoUI.getInput().addEventListener('input', function () { TodoUI.showHint(''); });
     refresh();
   });
