@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>کارهای روزانه</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="app__title">کارهای روزانه</h1>
+
+    <form id="add-form" class="add-form" autocomplete="off">
+      <input id="new-title" class="add-form__input" type="text" maxlength="200"
+             placeholder="کار جدید را بنویسید…" aria-label="عنوان کار جدید">
+      <button class="btn btn--primary" type="submit">افزودن</button>
+    </form>
+    <p id="form-hint" class="hint" role="alert" hidden></p>
+
+    <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    <p id="empty-state" class="empty">هنوز کاری ثبت نشده است.</p>
+
+    <footer class="footer">
+      <span id="counter" class="footer__counter">۰ کار باقی مانده</span>
+      <div class="filters" role="group" aria-label="فیلتر کارها">
+        <button class="btn filter is-active" type="button" data-filter="all">همه</button>
+        <button class="btn filter" type="button" data-filter="active">فعال</button>
+        <button class="btn filter" type="button" data-filter="done">انجام‌شده</button>
+      </div>
+      <button id="clear-done" class="btn btn--ghost" type="button">پاک کردن انجام‌شده‌ها</button>
+    </footer>
+  </main>
+
+  <script src="storage.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
