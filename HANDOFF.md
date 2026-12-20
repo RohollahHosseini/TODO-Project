@@ -5,7 +5,7 @@ Short, current summary for whoever (agent or account) picks this up next. The ta
 ## Status
 - Spec: done (`TODO-spec.md`)
 - Workflow and task board: set up (`AGENTS.md`, `TASKS.md`)
-- Code: v1 complete (T01–T08 done). Open `index.html` in a browser; no build needed.
+- Code: v1 complete (T01–T08 done). Documentation: README added (T09 done). Open `index.html` in a browser; no build needed.
 
 ## Decisions
 - No build step, no dependencies. Plain `index.html` + `styles.css` + `storage.js` + `ui.js` + `app.js`, loaded with classic `<script>` tags (ES modules do not work from `file://`).
@@ -31,6 +31,7 @@ v1 is finished. Next work is outside v1 (see the spec's "next steps": Dataverse 
 - 2026-12-20 — T06 (filters and remaining counter) merged.
 - 2026-12-20 — T07 (clear completed) merged.
 - 2026-12-20 — T08 (responsive polish and final acceptance check) merged.
+- 2026-12-20 — T09 (project README documentation) merged.
 
 ## Handoff prompt (paste into a new AI / account)
 > Read `AGENTS.md`, `TODO-spec.md`, `TASKS.md` and `HANDOFF.md` in this repo. Follow the Workflow in `AGENTS.md`: pull, claim the first available task in `TASKS.md` (push the claim; if rejected, pick another), work on a `task/Txx-...` branch, open a PR, and stop after that one task.
