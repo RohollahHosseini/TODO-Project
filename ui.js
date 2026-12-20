@@ -49,6 +49,39 @@
     els.empty.hidden = items.length > 0;
   }
 
+  // --- T05: inline edit ---
+  /**
+   * Replaces the title of `li` with an input.
+   * onSave(value) must return true to close the editor (false keeps it open).
+   * onCancel() is called on Esc. Blur saves like Enter.
+   */
+  function startEdit(li, currentTitle, onSave, onCancel) {
+    var titleEl = li.querySelector('.todo-item__title');
+    if (!titleEl || li.querySelector('.todo-item__edit')) return;
+
+    var input = document.createElement('input');
+    input.type = 'text';
+    input.className = 'todo-item__edit';
+    input.maxLength = 200;
+    input.value = currentTitle;
+    input.setAttribute('aria-label', 'ویرایش عنوان');
+    li.replaceChild(input, titleEl);
+    input.focus();
+    input.select();
+
+    var finished = false;
+    function save() {
+      if (finished) return;
+      finished = true; // guard: removing the input below fires blur again
+      if (!onSave(input.value)) finished = false; // invalid title: stay in edit mode
+    }
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); save(); }
+      else if (e.key === 'Escape') { e.preventDefault(); finished = true; onCancel(); }
+    });
+    input.addEventListener('blur', save);
+  }
+
   function showHint(message) {
     els.hint.textContent = message || '';
     els.hint.hidden = !message;
@@ -57,6 +90,7 @@
   global.TodoUI = {
     init: init,
     render: render,
+    startEdit: startEdit,
     showHint: showHint,
     getInput: function () { return els.input; }
   };

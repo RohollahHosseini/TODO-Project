@@ -53,6 +53,24 @@
     if (id) commit(TodoStore.remove(items, id));
   }
 
+  // --- T05: edit title (double-click) ---
+  function onListDblClick(event) {
+    if (!event.target.classList.contains('todo-item__title')) return;
+    var li = event.target.closest('.todo-item');
+    var item = items.filter(function (it) { return it.id === li.dataset.id; })[0];
+    if (!item) return;
+    TodoUI.startEdit(li, item.title, function (value) {
+      var v = TodoStore.validateTitle(value);
+      if (!v.ok) { TodoUI.showHint(v.error); return false; } // keep editor open
+      TodoUI.showHint('');
+      commit(TodoStore.update(items, item.id, v.value));
+      return true;
+    }, function () {
+      TodoUI.showHint('');
+      refresh(); // restore the old title
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     TodoUI.init();
     items = TodoStore.load();
@@ -60,6 +78,7 @@
     var list = document.getElementById('todo-list');
     list.addEventListener('change', onListChange);
     list.addEventListener('click', onListClick);
+    list.addEventListener('dblclick', onListDblClick);
     TodoUI.getInput().addEventListener('input', function () { TodoUI.showHint(''); });
     refresh();
   });
