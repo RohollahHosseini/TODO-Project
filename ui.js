@@ -18,10 +18,26 @@
     li.className = 'todo-item' + (item.done ? ' is-done' : '');
     li.dataset.id = item.id;
 
+    // --- T04: checkbox ---
+    var check = document.createElement('input');
+    check.type = 'checkbox';
+    check.className = 'todo-item__check';
+    check.checked = item.done;
+    check.setAttribute('aria-label', 'انجام شد');
+    li.appendChild(check);
+
     var title = document.createElement('span');
     title.className = 'todo-item__title';
     title.textContent = item.title; // textContent: never inject user text as HTML
     li.appendChild(title);
+
+    // --- T04: delete button ---
+    var del = document.createElement('button');
+    del.type = 'button';
+    del.className = 'todo-item__delete';
+    del.textContent = '×';
+    del.setAttribute('aria-label', 'حذف کار');
+    li.appendChild(del);
 
     return li;
   }
