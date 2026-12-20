@@ -9,8 +9,8 @@ Owner: the account/agent name that claimed the task (e.g. `account-A`, `account-
 
 | ID  | Title | Status | Owner | Depends on | Files you may touch |
 |-----|-------|--------|-------|------------|---------------------|
-| T01 | HTML skeleton + base CSS (RTL, Persian) | todo |  | — | `index.html`, `styles.css` |
-| T02 | Data layer: `TodoStore` (load/save/validate/add/toggle/remove/update/clearDone/countActive) | todo |  | — | `storage.js` |
+| T01 | HTML skeleton + base CSS (RTL, Persian) | in-progress | claude | — | `index.html`, `styles.css` |
+| T02 | Data layer: `TodoStore` (load/save/validate/add/toggle/remove/update/clearDone/countActive) | in-progress | claude | — | `storage.js` |
 | T03 | Wiring + render list + add task (Enter / «افزودن»), reject empty titles | todo |  | T01, T02 | `app.js`, `ui.js`, `index.html` (script tags only) |
 | T04 | Toggle done + delete | todo |  | T03 | `ui.js`, `app.js`, `styles.css` |
 | T05 | Edit title (double-click; Enter saves, Esc cancels) | todo |  | T03 | `ui.js`, `app.js`, `styles.css` |
