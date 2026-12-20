@@ -17,6 +17,7 @@ Owner: the account/agent name that claimed the task (e.g. `account-A`, `account-
 | T06 | Filters (all / active / done) + remaining counter | done | claude | T04 | `ui.js`, `app.js`, `styles.css` |
 | T07 | Clear all completed | done | claude | T04 | `ui.js`, `app.js`, `styles.css` |
 | T08 | Responsive polish + final run of the acceptance checklist | done | claude | T05, T06, T07 | `styles.css` (+ small fixes anywhere, noted in the PR) |
+| T09 | Add project README documentation | in-progress | ChatGPT | T08 | `README.md` |
 
 T01 and T02 are independent: two accounts can take them at the same time.
 T05, T06 and T07 can run in parallel after their dependencies are `done`.
@@ -55,6 +56,11 @@ T05, T06 and T07 can run in parallel after their dependencies are `done`.
 ### T08 — Polish + final check
 - Verify layout on a narrow (≈360px) and a wide viewport.
 - Walk through every item in the acceptance checklist in `HANDOFF.md`, fix small issues, and tick the boxes.
+
+### T09 — Add project README
+- Add a root-level `README.md` describing the current v1 app, features, architecture, file structure, local run instructions, data model, and explicitly out-of-scope/future features.
+- Keep all statements consistent with the current source and spec; do not claim Dataverse sync is implemented.
+- Done when: the README is accurate, self-contained, and its links/commands match this repository.
 
 ## Adding a task
 Append a new row (next free ID) with status `todo`. Do not renumber existing tasks.
