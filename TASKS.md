@@ -18,6 +18,7 @@ Owner: the account/agent name that claimed the task (e.g. `account-A`, `account-
 | T07 | Clear all completed | done | claude | T04 | `ui.js`, `app.js`, `styles.css` |
 | T08 | Responsive polish + final run of the acceptance checklist | done | claude | T05, T06, T07 | `styles.css` (+ small fixes anywhere, noted in the PR) |
 | T09 | Add project README documentation | done | ChatGPT | T08 | `README.md` |
+| T10 | Tests, check.sh, file map, AI-usage rules and full workflow docs | in-progress | claude | T09 | `tests/`, `scripts/`, `docs/`, `check.sh`, `AGENTS.md`, `TASKS.md`, `HANDOFF.md`, `README.md`, `CLAUDE.md`, `GEMINI.md`, `.github/`, `.editorconfig`, `.gitignore` |
 
 T01 and T02 are independent: two accounts can take them at the same time.
 T05, T06 and T07 can run in parallel after their dependencies are `done`.
