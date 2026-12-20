@@ -15,6 +15,7 @@
   function refresh() {
     TodoUI.render(visibleItems(), state);
     TodoUI.renderFooter(TodoStore.countActive(items), state.filter);
+    document.getElementById('clear-done').disabled = items.every(function (it) { return !it.done; }); // T07
   }
 
   function onFilterClick(event) {
@@ -44,6 +45,11 @@
     commit(TodoStore.add(items, v.value));
     input.value = '';
     input.focus();
+  }
+
+  // --- T07: clear completed ---
+  function onClearDone() {
+    commit(TodoStore.clearDone(items));
   }
 
   // --- T04: toggle + delete (event delegation on the list) ---
@@ -91,6 +97,7 @@
     list.addEventListener('click', onListClick);
     list.addEventListener('dblclick', onListDblClick);
     document.querySelector('.filters').addEventListener('click', onFilterClick);
+    document.getElementById('clear-done').addEventListener('click', onClearDone);
     TodoUI.getInput().addEventListener('input', function () { TodoUI.showHint(''); });
     refresh();
   });
